@@ -8,5 +8,7 @@
     "url": "https://rpgmeet.app"
   },
   "license": "MIT",
-  "homepage": "https://rpgmeet.app/public/docs/assistants.md"
+  "homepage": "https://rpgmeet.app/public/docs/assistants.md",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://rpgmeet.app/public/docs/privacy-policy.md"
 }
