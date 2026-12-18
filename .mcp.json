@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rpg-meet": {
+      "type": "http",
+      "url": "https://rpgmeet.app/mcp"
+    }
+  }
+}
