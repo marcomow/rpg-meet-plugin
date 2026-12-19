@@ -13,13 +13,13 @@ The plugin holds the `game-master-assistant` skill and the RPG Meet connector (h
 The RPG Meet connector acts as you, at the tables you own or sat at, and only does what you could do yourself in the app. Besides reading the table, its tools can:
 
 - **Show things to everyone at the table:** change the background, spotlight and shared music, add or change notes, pictures and tokens on the shared board, roll dice (the result is shown to all), and change the initiative order. Everyone at the table sees these changes.
-- **Change your own setup:** your look, title, avatar, stats, voice, view and nickname at that table.
+- **Change your own setup:** your look, title, avatar, stats, voice, view and nickname at that table, and your characters there: save one, switch the one on your tile, or remove one.
 - **Keep your saved scenes:** save, play, reorder and remove scenes that only you see. Playing one changes the background and music and puts its pictures on the board for everyone. Where the chat can show it, the session plan appears as cards you can play from.
 - **Find pictures and music:** search Wikimedia Commons for freely licensed pictures (credited in the picture's info) and pick from a list of checked music tracks. These only read.
 - **Card decks:** draw, shuffle and turn the table's shared deck on or off.
 - **Label your tables:** give a table a name that only you see in your list.
 - **Post outside the table:** add or remove webhooks that send table events, such as rolls, to an address you choose, for example a Discord channel.
-- **Delete things:** remove a board item, clear your pen strokes, remove an entry or clear the initiative order, and reset your own setup, remove a saved scene. The `undo` tool puts back your last removal once.
+- **Delete things:** remove a board item, clear your pen strokes, remove an entry or clear the initiative order, reset your own setup, remove a saved scene or a character. The `undo` tool puts back your last removal once.
 - **Change access (paid tables you own only):** lock or unlock the table, let in or turn away people who are waiting, and remove a person from the call.
 
 Apart from those webhooks, it cannot send messages or email or publish anything outside the table. It cannot take payments, create tables, or change other players' setups. Claude asks before removing or deleting anything.
