@@ -4,7 +4,7 @@ Prepare and run tabletop role-playing sessions at your [RPG Meet](https://rpgmee
 
 ## Use it
 
-Ask Claude to "prepare a one-shot for Green Oaks" or "be my session assistant". Claude asks what it needs, plans the session scene by scene and saves each scene at your table, in order, where only you see it: its background and music, your notes, and the NPC pictures and handouts the players see when it plays. It sets the game in your Play tab and its stats on your tile. During the session, say "next scene" or what the players do, or tap "Next" in the app: the background, the music and the board change, and Claude gives you a short cue.
+Ask Claude to "prepare a one-shot for Green Oaks" or "be my session assistant". Claude asks what it needs, plans the session scene by scene and saves each scene at your table, in order, where only you see it: its background and music, your notes, and the NPC pictures and handouts the players see when it plays. Twists and late arrivals stay hidden from the players until you say so. It sets the game in your Play tab and its stats on your tile. During the session, say "next scene" or what the players do, or tap "Next" in the app: the background, the music and the board change, and Claude gives you a short cue.
 
 The plugin holds the `game-master-assistant` skill and the RPG Meet connector (https://rpgmeet.app/mcp). Connect it from the plugin's page and sign in with your RPG Meet account.
 
