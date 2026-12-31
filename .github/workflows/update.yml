@@ -1,0 +1,31 @@
+# The plugin is written in RPG Meet's own repository. Each release of the app serves it as an
+# archive; this copies it here when it changed. Changes made here by hand are overwritten.
+name: Update from RPG Meet
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          mkdir "$RUNNER_TEMP/plugin"
+          curl -fsSL --retry 3 "https://rpgmeet.app/public/claude-plugin.tar.gz?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/plugin.tar.gz"
+          tar -xzf "$RUNNER_TEMP/plugin.tar.gz" -C "$RUNNER_TEMP/plugin"
+          # Nothing is touched unless a whole plugin arrived.
+          version=$(jq -er 'select(.name == "rpg-meet") | .version' "$RUNNER_TEMP/plugin/.claude-plugin/plugin.json")
+          test -s "$RUNNER_TEMP/plugin/skills/game-master-assistant/SKILL.md"
+          rsync -a --checksum --delete --exclude .git --exclude .github "$RUNNER_TEMP/plugin/" ./
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "RPG Meet $version"
+          git push
